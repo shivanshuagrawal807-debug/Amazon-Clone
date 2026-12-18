@@ -1,0 +1,665 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Amazon.com - Project</title>
+    <link rel="icon" type="image/png" href="Images/amazon_logo.webp">
+    <link rel="stylesheet" href="stylesheet.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css" integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg==" crossorigin="anonymous" referrerpolicy="no-referrer">
+</head>
+
+<body>
+    <!-- Creating Navbar -->
+    <header>
+        <div class="navbar">
+
+            <a class="navbar_logo border" href="https://www.amazon.in">
+                <div class="logo"></div>
+            </a>
+
+            <a class="navbar_adress border" href="https://www.amazon.in/gp/css/homepage.html">
+                <p class="Address_first">Deliver to</p>
+                <div class="add_icon">
+                    <i class="fa-solid fa-location-dot"></i>
+                    <p class="address_second">India</p>
+                </div>  
+            </a>
+
+            <form class="navbar_search" action="https://www.amazon.in/s">
+
+                <select class="select_dropdown"><option>All</option></select>
+                <input class="Search_bar" name="k" placeholder="Search Amazon" required>
+
+             <button class="search_logo" type="submit">
+                <i class="fa-brands fa-sistrix"></i>
+            </button>
+
+            </form>
+
+            <div class="navbar_lang border">
+             <img src="https://flagcdn.com/w40/in.png" alt="India flag">
+             <span>EN</span>
+             <i class="fa-solid fa-caret-down"></i>
+            </div>
+
+
+            <a class="navbar_signin border" href="https://www.amazon.in/gp/css/homepage.html">
+               <p><span>Hello, sign in</span></p>
+
+               <div class="Second_text">
+                    Account & Lists
+               </div>
+            </a>
+
+            <a class="navbar_orders border" href="https://www.amazon.in/gp/css/order-history">
+                <p><span>Returns</span></p>
+
+                <div class="Second_text">
+                    & Orders
+                </div>
+            </a>
+
+            <a class="navbar_cart border" href="https://www.amazon.in/gp/cart/view.html">
+                <i class="fa-solid fa-cart-shopping"></i>
+                    Cart
+            </a>
+        </div>
+
+        <!-- Second Row of Navbar -->
+
+        <div class="Pannel">
+            <div class="Pannel_all">
+                 <i class="fa-solid fa-bars"></i>
+                 All
+            </div>
+            
+            <div class="Pannel_options">
+                <p class="border"><a href="https://www.amazon.in/amazonpay/home">Amazon Pay</a></p>
+                <p class="border"><a href="https://www.amazon.in/mobile-phones/b/?ie=UTF8&node=1389401031">Mobile</a></p>
+                <p class="border"><a href="https://www.amazon.in/deals">Today's Deal</a></p>
+                <p class="border"><a href="https://www.amazon.in/deals?bubble-id=deals-collection-coupons">Coupons</a></p>
+                <p class="border"><a href="https://www.amazon.in/ap/signin?openid.pape.max_auth_age=3600&openid.return_to=https%3A%2F%2Fwww.amazon.in%2Fflights%3Fref_%3Dnav_cs_apay_desktop_topnav_flights&openid.identity=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0%2Fidentifier_select&openid.assoc_handle=amzn_hfctl_in&openid.mode=checkid_setup&language=en_IN&openid.claimed_id=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0%2Fidentifier_select&openid.ns=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0">Flights</a></p>
+                <p class="border"><a href="https://www.amazon.in/gp/help/customer/display.html?nodeId=G508510">Customer Service</a></p>
+                <p class="border"><a href="https://www.amazon.in/gp/bestsellers/">Best Seller</a></p>
+                <p class="border"><a href="https://www.amazon.in/gp/new-releases/">New Releases</a> </p>
+                <p class="border"><a href="https://www.amazon.in/gp/browse.html?node=6648217031">Fashion</a></p>
+                <p class="border"><a href="https://www.amazon.in/electronics/b/?ie=UTF8&node=976419031">Electronics</a></p>
+                <p class="border"><a href="https://www.amazon.in/computers-and-accessories/b/?ie=UTF8&node=976392031">Computers</a></p>
+                <p class="border"><a href="https://www.amazon.in/amz-books/store?node=976389031&ref_=apb_psf&ie=UTF8&ref_=nav_cs_books&ccs_id=391cf71c-53a9-4302-9c43-db33d8738bd0">Books</a></p>
+                <p class="border"><a href="https://www.amazon.in/amz-books/store?node=1634753031&ref_=dbs_ksf_nav_cs_kindle_books&storeType=browse&filters=v1%3AFORMAT%5Bkindle_edition%5D&ie=UTF8&ccs_id=557493b1-a294-4212-b313-9e01adea705f">Kindle eBooks</a></p>
+                <p class="border"><a href="https://www.amazon.in/Car-Motorbike-Store/b/?ie=UTF8&node=4772060031&ref_=nav_cs_automotive">Cars & Motorbike</a></p>
+                <p class="border"><a href="https://www.amazon.in/gift-card-store/b/?ie=UTF8&node=3704982031">Gift Card</a></p>
+            </div>
+        </div>  
+     </header>
+
+     <!-- Hero Section -->
+     <div class="hero_Section">  
+
+        <a id="box1" href="https://www.amazon.in/b/?_encoding=UTF8&_encoding=UTF8&node=217099008031&ref_=NACWD1BAU&pd_rd_w=qs1dC&content-id=amzn1.sym.fed6970c-7f9e-4827-b5fa-07a6dc86e185&pf_rd_p=fed6970c-7f9e-4827-b5fa-07a6dc86e185&pf_rd_r=KF50P9M3AR72XY4FN1GN&pd_rd_wg=AYqJ6&pd_rd_r=e141158b-a0e6-4afc-96e1-00df49d9e0ba">
+            <h2>Deals
+            Under ₹499*</h2>
+            <img src="Images/cosmetics.jpg">
+        </a>
+
+        <a id="box2" href="https://www.amazon.in/s?k=keyboard%27&crid=2EHI6KM65SVO2&sprefix=keyboar%2Caps%2C1246&ref=nb_sb_noss_2">
+            <h2>Up to 75% off</h2>
+            <p>Deals on mice, keyboard & more</p>
+            <img src="Images/keyboard_image.jpg">
+        </a>
+
+        <a id="box3" href="https://www.amazon.in/s?rh=n%3A222125781031%2Cp_36%3A-19900&_encoding=UTF8&applicationType=BROWSER&content-id=amzn1.sym.e4a4ebf6-9fb5-41e1-9df6-2328bd3b7805&deviceOS=Windows&handlerName=BrowsePage&pageId=222125781031&pageType=Browse&pd_rd_r=fca15a0d-a730-4209-b577-f0229e9fdcac&pd_rd_w=ca7XX&pd_rd_wg=fxg5N&pf_rd_p=e4a4ebf6-9fb5-41e1-9df6-2328bd3b7805&pf_rd_r=W0X6AW7KTPJXE7SP44V6&softwareClass=Web+Browser&ref=pd_hp_d_r_btf_unk">
+            <p>Ultimate brand sale</p>
+            <h2>Starting ₹299</h2>
+            <img src="Images/box3.jpg">
+        </a>
+
+        <a id="box4" href="https://www.amazon.in/l/21557580031/?_encoding=UTF8&pd_rd_w=u4jW2&content-id=amzn1.sym.43392128-2c18-4788-87b3-cffda1967910&pf_rd_p=43392128-2c18-4788-87b3-cffda1967910&pf_rd_r=Q1S6YH12AH066BWP4A7K&pd_rd_wg=PhtXX&pd_rd_r=c07b9465-5727-4f0c-9b42-6be120ca4d47&ref_=pd_hp_d_r_atf_unk">
+            <h2>Starting ₹99</h2>
+            <p>Make it merry & bright</p>
+            <p>Decor,wreath & more</p>
+            <img src="Images/box4.jpg">
+        </a>
+
+        <a id="box5" href="https://www.amazon.in/l/37303949031/?_encoding=UTF8&pd_rd_w=wL7dW&content-id=amzn1.sym.7d6d14ab-7c31-409b-aeac-9e16adcdb3fe&pf_rd_p=7d6d14ab-7c31-409b-aeac-9e16adcdb3fe&pf_rd_r=W4RP6A7P008GH0KZ4RAW&pd_rd_wg=Y84tJ&pd_rd_r=52d81219-f2f1-41e7-b53a-d4937a536c4c&ref_=pd_hp_d_r_atf_unk">
+            <h2>Up to 80% off</h2>
+            <p>Clearance store</p>
+            <img src="Images/box5.jpg">
+        </a> 
+     </div>
+
+     <!-- Hero Section Card 1 -->
+
+     <div class="card_section">
+
+        <div class="card">
+              <h3>All under ₹499 | Fashion, home & more </h3>
+
+             <div class="cards_items card1">
+
+                <a class="items" href="https://www.amazon.in/s?i=specialty-aps&srs=224575872031&rh=p_36%3A-9900&s=popularity-rank&fs=true&_encoding=UTF8&content-id=amzn1.sym.e4a4ebf6-9fb5-41e1-9df6-2328bd3b7805&pd_rd_r=da4ac236-fd5e-4057-abf8-c31b2c35b070&pd_rd_w=hi8Og&pd_rd_wg=QimJL&pf_rd_p=e4a4ebf6-9fb5-41e1-9df6-2328bd3b7805&pf_rd_r=KMN0GVG27BZ5P5JVHVCX&ref=pd_hp_d_r_btf_unk">
+                <img src="Images/item1.webp">
+                <p id="name">Mega saving</p>
+                </a>
+
+                <a class="items" href="https://www.amazon.in/s?rh=n%3A222125781031%2Cp_36%3A-19900&_encoding=UTF8&applicationType=BROWSER&content-id=amzn1.sym.e4a4ebf6-9fb5-41e1-9df6-2328bd3b7805&deviceOS=Windows&handlerName=BrowsePage&pageId=222125781031&pageType=Browse&pd_rd_r=25e26af5-679b-49fb-9967-497f68306b7d&pd_rd_w=86noB&pd_rd_wg=ix7sy&pf_rd_p=e4a4ebf6-9fb5-41e1-9df6-2328bd3b7805&pf_rd_r=MZJK7N95T47T3ATMRSFF&softwareClass=Web+Browser&ref=pd_hp_d_r_btf_unk">
+                <img src="Images/item2.webp">
+                <p id="name">Budget buy</p>
+                </a>
+
+                <a class="items" href="https://www.amazon.in/s?rh=n%3A222131806031%2Cp_36%3A-29900&_encoding=UTF8&applicationType=BROWSER&content-id=amzn1.sym.e4a4ebf6-9fb5-41e1-9df6-2328bd3b7805&deviceOS=Windows&handlerName=BrowsePage&pageId=222131806031&pageType=Browse&pd_rd_r=35ed5bd7-ad26-4913-9026-4efc7e96c263&pd_rd_w=3y6Gf&pd_rd_wg=8syUq&pf_rd_p=e4a4ebf6-9fb5-41e1-9df6-2328bd3b7805&pf_rd_r=FE6M25NPG8FHF8SEQX71&softwareClass=Web+Browser&ref=pd_hp_d_r_btf_unk">
+                <img src="Images/item3.png">
+                <p id="name">Value pick</p>
+                </a>
+
+                <a class="items" href="https://www.amazon.in/b/?_encoding=UTF8&node=217099008031&pd_rd_w=YK0rj&content-id=amzn1.sym.e4a4ebf6-9fb5-41e1-9df6-2328bd3b7805&pf_rd_p=e4a4ebf6-9fb5-41e1-9df6-2328bd3b7805&pf_rd_r=WDKXV648XFB8DAKW5CAT&pd_rd_wg=2TTxk&pd_rd_r=5a368fd7-dd51-47aa-a261-9ada52cc0953&ref_=pd_hp_d_r_btf_unk">
+                <img src="Images/item4.webp">
+                <p id="name">Explore more</p>
+                </a>
+
+            </div>
+
+         </div> 
+        
+         <!-- Hero Section Card 2 -->
+
+         <div class="card">
+              <h3>Trending Under ₹199 Cleaners | Brushes & more </h3>
+
+             <div class="cards_items">
+
+                <a class="items" href="https://www.amazon.in/s?k=amazon-container&crid=2WSBUPD553I5R&sprefix=amazon-contai%2Caps%2C431&ref=nb_sb_noss_2">
+                <img src="Images/grid2_1.jpg">
+                <p id="name">Amazon-Container</p>
+                <p id="price">₹199</p>
+                </a>
+
+                <a class="items" href="https://www.amazon.in/s?k=amazon-brand+liquid&crid=11Z8052BHCVFO&sprefix=amazon-brand+liqu%2Caps%2C425&ref=nb_sb_noss_2">
+                <img src="Images/grid2_2.jpg">
+                <p id="name">Amazon-Brand Liquid</p>
+                <p id="price">₹189</p>
+                </a>
+
+                <a class="items" href="https://www.amazon.in/s?k=amazon-brush&crid=12SY7VEDBY8KD&sprefix=amazon-brus%2Caps%2C468&ref=nb_sb_noss_2">
+                <img src="Images/grid2_3.jpg">
+                <p id="name">Amazon-Brush</p>
+                <p id="price">₹189</p>
+                </a>
+
+                <a class="items" href="https://www.amazon.in/s?k=amazon+brush+detergent&crid=2DV5UY1D2UILC&sprefix=amazon+brdetergent%2Caps%2C1623&ref=nb_sb_noss">
+                <img src="Images/grid2_4.jpg">
+                <p id="name">Explore more products</p>
+                <p id="price">₹149</p>
+                </a>
+
+             </div>
+
+         </div>  
+
+         <!-- Hero Section Card 3 -->
+
+         <div class="card">
+              <h3>All under ₹499 Fashion | Curtains & more</h3>
+
+             <div class="cards_items">
+
+                <a class="items" href="https://www.amazon.in/Story-Home-Blackout-Curtains-Darkening/dp/B0F7L6FXS5/?_encoding=UTF8&pd_rd_w=6u955&content-id=amzn1.sym.01bfc769-e317-4c6b-a7e5-53c4a9d191de&pf_rd_p=01bfc769-e317-4c6b-a7e5-53c4a9d191de&pf_rd_r=35B97859WS53EAH8DWKH&pd_rd_wg=xTYkQ&pd_rd_r=b1576c93-8733-4eb1-87a1-00a66bbe7c6f&ref_=pd_hp_d_r_btf_dealz_rd&th=1">
+                <img src="Images/grid3_1.jpg">
+                <p id="name">Curtains</p>
+                <p id="price">₹499</p>
+                </a>
+
+                <a class="items" href="https://www.amazon.in/Yellow-Weaves-Jacquard-Fabric-Curtains/dp/B0B84TL7MS/?_encoding=UTF8&pd_rd_w=6u955&content-id=amzn1.sym.01bfc769-e317-4c6b-a7e5-53c4a9d191de&pf_rd_p=01bfc769-e317-4c6b-a7e5-53c4a9d191de&pf_rd_r=35B97859WS53EAH8DWKH&pd_rd_wg=xTYkQ&pd_rd_r=b1576c93-8733-4eb1-87a1-00a66bbe7c6f&ref_=pd_hp_d_r_btf_dealz_rd&th=1">
+                <img src="Images/grid3_2.jpg">
+                <p id="name">Curtains & Hook</p>
+                <p id="price">₹499</p>
+                </a>
+
+                <a class="items" href="https://www.amazon.in/s?k=amazon+curtains&crid=CAJX700MXIGB&sprefix=amazon+cur%2Caps%2C634&ref=nb_sb_noss_2">
+                <img src="Images/grid3_3.jpg">
+                <p id="name">Amazon-Curtains</p>
+                <p id="price">₹449</p>
+                </a>
+
+                <a class="items" href="https://www.amazon.in/s?k=curtain+cloth&crid=2SVGIOVFY1PN2&sprefix=curtain%2Caps%2C585&ref=nb_sb_noss_2">
+                <img src="Images/grid3_4.jpg">
+                <p id="name">Curtain-cloth</p>
+                <p id="price">₹399</p>
+                </a>
+
+            </div>
+
+         </div>  
+
+         <!-- Hero Section Card 4 -->
+
+         <div class="card">
+              <h3>All under ₹399 Utensils | Cups & many more </h3>
+
+            <div class="cards_items">
+
+                <a class="items" href="https://www.amazon.in/Mawana-White-Sugar-Sachets-5gx100/dp/B09H4HYSWS/ref=sr_1_6?crid=A1JFN2PZTFIV&dib=eyJ2IjoiMSJ9.8HCeAym4GW0uD-3pyBoY2g_JWHAPin4Zg0XBBcZMqNwH7Ewz1Lgi41wctmVgioNQgZJyHXD9ygIP2KhFZV44sP7_-I6tkXZw8Pp1Jej4-5uKaouhmvm3idUerr9BsicokF2N-CtcFvnvRl1k3bXRZlY534TyFkI_rIhLvq8Mzi3VmHJD0XSmUnLsu_YPYbnK-6Kpyis6NONFNmjrzQqp_7sJcbSJuzjxDEsSghpDWuHyykXjQNTmm0JXT0AvS0VJlb6U5xLIrlKLgir0I2CzKpARdhLxorKgrn954aibTx4.yrgz2dKjf7je7tHJDt_VHq5OfIBDHHyLlew0gsklKvk&dib_tag=se&keywords=mini+sugar+packets&qid=1797415257&sprefix=mini+sugar+pac%2Caps%2C557&sr=8-6">
+                <img src="Images/grid4_1.jpg">
+                <p id="name">Mini sugar-packets</p>
+                <p id="price">₹249</p>
+                </a>
+
+                <a class="items" href="https://www.amazon.in/s?k=premium+coffe&dc&crid=8U3MPJ9LP8OB&sprefix=premium%2Caps%2C632&ref=a9_asc_1">
+                <img src="Images/grid4_2.jpg">
+                <p id="name">Premium-Coffe</p>
+                <p id="price">₹399</p>
+                </a>
+
+                <a class="items" href="https://www.amazon.in/Container-Leak-Proof-Travel-Friendly-Essential-Box-360gm/dp/B0FQW6HLYM/ref=sr_1_30?crid=39QCYSZCZMKY3&dib=eyJ2IjoiMSJ9.m4XqrQkjMdWoUK5KmWD_KuLHx2WGHRuyR9vypAJl4uDyrqmFAl6T71n1631N_7R-xC8H-sAsSIGKQFhAm3tJth2H-ZGKnF8-GI4p2_qZ6_74j6g2azgM-2KyTXJkZSIFzxJN48oc324kLH06fY_XxoglxivEO2rImBkwoc2siJKmbKHh6CzjWkk2u5EH2wl3bMO1FzGea6-SDVVvYuvPbnK98UArpUZnXflyxGv_pudeAHXNA05gNv4IW4z10cPj6SGEQzWyIm2tlCgolfS5gKghtryU3nTuzRBEUyBetCs.V8GmmjB2Oexr6JpPaBE9z24HdVUjPbEF0wtJWjqxHAc&dib_tag=se&keywords=milk%2Bcontainer&qid=1797415385&sprefix=milk%2Caps%2C1794&sr=8-30&th=1">
+                <img src="Images/grid4_3.jpg">
+                <p id="name">Milk-Containers</p>
+                <p id="price">₹299</p>
+                </a>
+
+                <a class="items" href="https://www.amazon.in/s?k=asthetic+Mugs&ref=nb_sb_noss">
+                <img src="Images/grid4_4.jpg">
+                <p id="name">Asthetic-Mugs</p>
+                <p id="price">₹399</p>
+                </a>
+
+            </div>
+
+         </div>  
+
+         </div>
+
+         <!-- 2nd Row of Card 1  -->
+
+         <div class="card_section">
+
+         <div class="card">
+             <h3>Upto 40% off on top smartphone brands</h3>
+
+             <div class="cards_items card1">
+
+                <a class="items" href="https://www.amazon.in/s?k=redmi+note+phones&crid=2NOK69YCRHBH7&sprefix=aesthetic+mug%2Caps%2C2030&ref=nb_sb_noss_1">
+                <img src="Images/2nd section grid1_1.webp">
+                <p id="name">Redmi Note Phones</p>
+                </a>
+
+                <a class="items" href="https://www.amazon.in/s?k=vivo+phones&crid=OL4ZD3Y249ON&sprefix=redmi+note+phones%2Caps%2C2017&ref=nb_sb_noss_1">
+                <img src="Images/2nd section grid1_2.webp">
+                <p id="name">Vivo | camera & music</p>
+                </a>
+
+                <a class="items" href="https://www.amazon.in/s?k=oneplus&crid=V2PPT4PPD3I5&sprefix=on%2Caps%2C1840&ref=nb_sb_noss_2">
+                <img src="Images/2nd section grid1_3.webp">
+                <p id="name">Oneplus | All-rounder</p>
+                </a>
+
+                <a class="items" href="https://www.amazon.in/s?k=poco+smartphone&crid=3SDOYBOFF73MB&sprefix=poco+sma%2Caps%2C394&ref=nb_sb_ss_mvt-t11-ranker_1_8">
+                <img src="Images/2nd section grid1_4.webp">
+                <p id="name">poco | Best Budget Friendly </p>
+                </a>
+
+            </div>
+
+         </div> 
+        
+         <!-- 2nd Row of Card 2 -->
+
+         <div class="card">
+              <h3>Under ₹499 | Best of home product </h3>
+
+             <div class="cards_items card1">
+
+                <a class="items" href="https://www.amazon.in/s?k=wall+clock&crid=3RRIP5CAOM8X&sprefix=wall+clock%2Caps%2C1234&ref=nb_sb_noss_1">
+                <img src="Images/2nd section grid2_1.webp">
+                <p id="name">Wall-clocks</p>
+                </a>
+
+                <a class="items" href="https://www.amazon.in/s?k=Amazon-pillow&crid=22P1KJBVZN8ZE&sprefix=amazon-pillow%2Caps%2C591&ref=nb_sb_noss_2">
+                <img src="Images/2nd section grid2_2.webp">
+                <p id="name">Amazon-Pillows</p>
+                </a>
+
+                <a class="items" href="https://www.amazon.in/s?k=Floor+mat&crid=1RYP3EL6E1NSH&sprefix=floor%2Caps%2C2263&ref=nb_sb_noss_2">
+                <img src="Images/2nd section grid2_3.webp">
+                <p id="name">Floor Mat</p>
+                </a>
+
+                <a class="items" href="https://www.amazon.in/s?k=Home+Products&crid=1JGWY8PMEXXOH&sprefix=home+pro%2Caps%2C1221&ref=nb_sb_noss_2">
+                <img src="Images/2nd section grid2_4.webp">
+                <p id="name">Explore more products</p>
+                </a>
+
+            </div>
+
+         </div>  
+
+         <!-- 2nd Row of Card 3 -->
+
+         <div class="card">
+              <h3>Upto 40% off on top flagship smartphone</h3>
+
+             <div class="cards_items card1">
+
+                <a class="items" href="https://www.amazon.in/Samsung-Storage-Creative-Wireless-Charging/dp/B0GL867NV5/ref=sr_1_2?crid=2Q38JZB9E3FBQ&dib=eyJ2IjoiMSJ9.rB3N3RWbDAVcoi803XDEmc4LFa_M3Oq8_W99DhBhHM5rgVLHFMPXVp8eYvh6bAj_q-jYnQt-VFU5mTIiJLRwbQhhwyOwJDYVtjUqQ76SE3Xia8xXxqfslwZkBycP7OIXzyOcGASUMPPM3J9V7MYzOW4kTtlRG2EAe7J0Xc3L0M2eq88h8b5P65RkEEUWgT44u2NDEFD9sO9fd8pYZTU0JVVnTWhpM2rzG3afWhXfJo4.mBukn4_IpEACN7dy63QE6uxMMp7NS4DgLcrl0G-R5E0&dib_tag=se&keywords=samsung%2Bs26%2Bultra&qid=1797426222&sprefix=samsung%2Bs26%2Caps%2C453&sr=8-2&th=1">
+                <img src="Images/2nd section grid3_1.webp">
+                <p id="name">Samsung S26 Plus</p>
+                </a>
+
+                <a class="items" href="https://www.amazon.in/iPhone-Pro-Max-512-ProMotion/dp/B0HJB3M4B8/ref=sr_1_4?crid=X9PKL7ZSMC0&dib=eyJ2IjoiMSJ9.jeVPFtu3V32hYoMhaMVvKui_nyuv6XdKlkSrePY25pomBECTHjlzW_iMhLKCU8oga2LFnAVnDDj50bFRoKK_3x9RTcSTHAE4mr0DtSYr_YyoZNgRQzqIKCu5UU5zGasnoZgiVb5zee47-bjysC1Ss8F9S1hX-aZ0qaq75NL8ys2AhIaS-qNuP8zNQ1pb91RVTgSnTO2ffGFdpWKPLTCjZBWZwqp4HeW9SbUUv9je4Gs.2hhGbWtAg0xXeGvEuUpxViKu3--qek-qg81WVg82bs0&dib_tag=se&keywords=iphone%2B18%2Bpro%2Bmax&qid=1797426268&sprefix=iphone%2B18%2Bpro%2Bmsa%2Caps%2C2004&sr=8-4&th=1">
+                <img src="Images/2nd section grid3_2.webp">
+                <p id="name">Iphone 18 Pro Max</p>
+                </a>
+
+                <a class="items" href="https://www.amazon.in/s?k=google+pixel&crid=DC2O8KU78UYL&sprefix=samsung+s26+%2Caps%2C2057&ref=nb_sb_noss_2">
+                <img src="Images/2nd section grid3_3.webp">
+                <p id="name">Google Pixel</p>
+                </a>
+
+                <a class="items" href="https://www.amazon.in/s?k=vivo+x300&ref=nb_sb_noss">
+                <img src="Images/2nd section grid3_4.webp">
+                <p id="name">Vivo X300</p>
+                </a>
+
+            </div>
+
+         </div>  
+
+         <!--2nd Row of Card 4 -->
+
+         <div class="card">
+              <h3>Under ₹2500 | Best Smartwatches</h3>
+
+            <div class="cards_items card1">
+
+                <a class="items" href="https://www.amazon.in/s?k=noise+smartwatch&crid=1WY3LKMK580XC&sprefix=noise+smartwatch%2Caps%2C1542&ref=nb_sb_noss_1">
+                <img src="Images/2nd section grid4_1.webp">
+                <p id="name">Noise | Top notch SmartWatch</p>
+                </a>
+
+                <a class="items" href="https://www.amazon.in/s?k=firebolt+smartwatch&crid=BEYDNMDXWX4V&sprefix=firebolt+%2Caps%2C517&ref=nb_sb_ss_mvt-t11-ranker_2_9">
+                <img src="Images/2nd section grid4_2.webp">
+                <p id="name">Firebolt SmartWatch</p>
+                </a>
+
+                <a class="items" href="https://www.amazon.in/Noise-ColorFit-Pulse-Smartwatch-Mocha/dp/B0D4ZFTLPX/ref=sr_1_3?crid=4NBHB28CA3SO&dib=eyJ2IjoiMSJ9.wIeVsfak5tCFf6K_wPE5fRpaL1FeZhPxYAXTP33cUSxRUnKZqCuENponmWIRMtmvbLWb5hLuGaFabCN8cjBEOyo8lPQOoCmwcf8yx-3J9XFzolHp-kG4rfhBJScyEZtm5lXL5X5voZwYjQAl_xSmJQ5RHFqfMoqOTB96BvWakD9ZbHp2VkPS1MAOzGoWCIf8R4E738OeTTiH-_MNtwxloWkUwe2pUyZZRGdcf_gaS3g.cibDlwzhETvH8oV7UgSKEOlxt797wlguJqs-S6mHpj4&dib_tag=se&keywords=noise+colorfit+pulse+3&nsdOptOutParam=true&qid=1797426539&sprefix=noise+col%2Caps%2C470&sr=8-3">
+                <img src="Images/2nd section grid4_3.webp">
+                <p id="name">Noise - Colourfit Pulse 3</p>
+                </a>
+
+                <a class="items" href="https://www.amazon.in/Samsung-Galaxy-Watch-Ultra2-Titanium/dp/B0H82PWRLL/ref=sr_1_3?crid=1WLX4GKNRGTXI&dib=eyJ2IjoiMSJ9.lYbBd5XIHUC3ZOwTSAcH-0QDUJz-osbsTbVvC7FiCJldoFc5PrICZaRScKWJLn8ycRiFpmhZPICDDXitRz2wpjW1Hqq9krsXUyp1GuIRImzOv_A-xMMHftJEp1sKwOKlkmdoXbDbS2non-cMYrFqEF8NUbuGmYRXSaEN25W93LwYU3FxzU9aJlcpFyQEI0rIAiOyZ9bdMxIh4h9cS6AuvP085TbrHj3dglQIdv_YKjc.z_ZkN94w_iPZYrscTDMgKZYpViQD7l2vkZRJCqacBa8&dib_tag=se&keywords=samsung%2Bwatch&nsdOptOutParam=true&qid=1797426573&sprefix=sam%2Caps%2C1588&sr=8-3&th=1">
+                <img src="Images/2nd section grid4_4.webp">
+                <p id="name">Samsung Watch Ultra 4</p>
+                </a>
+
+            </div>
+
+         </div>  
+
+        </div>
+
+
+     <!-- 3rd Row of Card 1 -->
+
+        <div class="card_section">
+
+          <div class="card">
+              <h3>Latest TVs from your favourite brands | Amazon Exclusive</h3>
+
+             <div class="cards_items card1">
+
+                <a class="items" href="https://www.amazon.in/Samsung-inches-Vision-Smart-QA43QN70HAULXL/dp/B0H2D8YVH9/ref=sr_1_3?crid=28BM2W3JXJGGH&dib=eyJ2IjoiMSJ9.fMqchgYMf-88r3roHXrEWHQudbvTAG6x8-vKZcYsoexN9dOJeQjOILiTZBrFL3la0wkbVWiZm-CVq9koladTlhWc1UngeuzqNMKcf3JCyt-CVe0fobwa1rIvZzwNNAFildKBnGOdyXmYLY02nzUfxTN3-HR1u1r2cJrLs_Z2K-DbrArLF2nxUyr1n-m74yHIUD_2OSRpAlY5ygK9NTNBuTBz3ABqIBtWe_CilqLCjbg.uXnmlom52AoufT9sGeDOY7HRrswcOypl6-oGxGGOkQU&dib_tag=se&keywords=samsung+QLED+tv&qid=1797426674&sprefix=samsung+qled+t%2Caps%2C420&sr=8-3">
+                <img src="Images/3rd section grid1_1.webp">
+                <p id="name">Samsung QLED Tv</p>
+                </a>
+
+                <a class="items" href="https://www.amazon.in/LG-inches-Ultra-Smart-43QNED65BLA/dp/B0GTZF4TBR/ref=sr_1_4?crid=16B9NYL7IXI7J&dib=eyJ2IjoiMSJ9.Q4EuJAbCrM76Z3lhKrnSiSfqMwlpqxNkREgSpy8ExhxDC8pr_yEIHmguKbp7xdSO1CkXrCXPOklj4D-CmBUoNLTYIlROpub23Jr0smsW12LnLuRYlX2FcHQl9R0_c3eCtj_yIIjAA0ZMdv3GTUJdB2RSRP3fe6csbO7t3i5dTFDCtneyP_Y10WU3QjjPn9qwmiLrLvrvDxw6FY4oK5703bd9Yvn2PX_sfSWPkSR-Yw0.Wy2UIY22jDpsz0nDjYLNrkcHJMSMH1ogoHjfrxkIqpg&dib_tag=se&keywords=lg%2BQLED%2Btv&qid=1797426706&sprefix=samsun%2Bqled%2Btv%2Caps%2C1574&sr=8-4&th=1">
+                <img src="Images/3rd section grid1_2.webp">
+                <p id="name">Lg QLED AI Tv</p>
+                </a>
+
+                <a class="items" href="https://www.amazon.in/Samsung-Speakers-Upscaling-Mini-LED-UA65M2EHAULXL/dp/B0GXTVZZWB/ref=sr_1_13?crid=2L49DZG2CFXCR&dib=eyJ2IjoiMSJ9.36fNOJ_midaiujJRWSZ3UsdgLqem-9v9Kcv_xChorTkc3o6I1cwUUb3ZunzEtHH3DEjVLTrF4rJgFnQWTJCMrANuFsABTzoVq62llsz5NBAhgzlqoMnyYbsp6JS-PBPT6-n3RVsEj2kCUewGSI6Hu3YUhdvB9ZVt4Wxa0mYoZ6rBYcnU7hh5HRgG3Sk69YmF001oRQhnhCw7heMk7JLME7VbmDCNKNgVrG1sPHAolzU.Sb3ElFK_DzYHAu64PNtdd5RjXxReCgGUN_ryOuwhvAY&dib_tag=se&keywords=samsung%2B4k%2Btv&qid=1797426741&sprefix=samsung%2B4k%2Caps%2C417&sr=8-13&th=1">
+                <img src="Images/3rd section grid1_3.webp">
+                <p id="name">Samsung 4k Tv</p>
+                </a>
+
+                <a class="items" href="https://www.amazon.in/s?k=samsung+QLED+tv&crid=28BM2W3JXJGGH&sprefix=samsung+qled+t%2Caps%2C420&ref=nb_sb_noss_2">
+                <img src="Images/3rd section grid1_4.webp">
+                <p id="name">Samsung QLED Tv</p>
+                </a>
+
+             </div>
+            </div> 
+        
+         <!-- 3nd Row of Card 2 -->
+
+         <div class="card">
+              <h3> Home Essentials | Under ₹1500 </h3>
+
+             <div class="cards_items card1">
+
+                <a class="items" href="https://www.amazon.in/Rivermoor-Ultrasoft-Bedsheet-Floral-White/dp/B0GGBC613Z/ref=sr_1_17?crid=25HAG8BGDJ407&dib=eyJ2IjoiMSJ9.NYab6mRjsCQgs979R320uzPZGTWUWcy7dC6rTvpMyWYQ_ngPv14Hk5J-u9gorFn31qs-468Z3Q9-IGgCWCVCKmaaNGogBjE0akcMmNNbt8L4qPiY0MMUKDRHCyLiLbfLT3rzXfXcfJ3FNqg85PlCiYYBHGDweeLcX8OME0UpmFuCwt4azJZOyq9dYqEVtwLVKrlGAOuAd22ht-xRYsmoYEov9ZURq-yBhZqHXnThBr23k7B1IHmmlYhHEBpWeIvzbw5DLflXfrAd29WRrcC112U9P5JkKeFswK8jgyFqGF0.k4V-hQv36GTCXslX4WAAR8ys1oCwVzcMV2udv6-dvuU&dib_tag=se&keywords=Bedsheet%2Bwith%2Bpillow&qid=1797427009&sprefix=bedsheet%2Bwith%2Bpill%2Caps%2C429&sr=8-17&th=1">
+                <img src="Images/3rd section grid2_1.webp">
+                <p id="name">Bedsheets & Pillow | Starting ₹1499</p>
+                </a>
+
+                <a class="items" href="https://www.amazon.in/s?k=cotton+bedsheet&crid=32055RB798QBN&sprefix=cotton+bedshe%2Caps%2C751&ref=nb_sb_noss_2">
+                <img src="Images/3rd section grid2_2.webp">
+                <p id="name">Cotton Bedsheet</p>
+                </a>
+
+                <a class="items" href="https://www.amazon.in/s?k=Bedsheet+with+pillow&crid=25HAG8BGDJ407&sprefix=bedsheet+with+pill%2Caps%2C429&ref=nb_sb_noss_2">
+                <img src="Images/3rd section grid2_3.webp">
+                <p id="name">Pillow Covers & Bedsheets</p>
+                </a>
+
+                <a class="items" href="https://www.amazon.in/s?k=Bedsheet&crid=D1LGG356CV0H&sprefix=bedsheet+with+pillow%2Caps%2C1073&ref=nb_sb_noss_2">
+                <img src="Images/3rd section grid2_4.webp">
+                <p id="name">Explore more Bedsheets</p>
+                </a>
+
+             </div>
+
+         </div>  
+
+         <!-- 3rd Row of Card 3 -->
+
+         <div class="card">
+              <h3>Deals in Computer Accessories</h3>
+
+            <div class="cards_items card1">
+
+                <a class="items" href="https://www.amazon.in/Kreo-Hive-75-HE-Adjustable/dp/B0GKFVTZ49/ref=sr_1_11?crid=1D4D5840IQ028&dib=eyJ2IjoiMSJ9.avDDJsNYmFLXLojKDX888GnS7dihZYZoF4ieMTpLcC8IA-17X5dHN63ARh8dX63BbY0-etYgK2uTkJMug7vQMKWFqfYQ0yrj_6v5LAxap66CMU2fBDmnC-uXHpKR86p4I1qETr7xSmJtCnVkxiU-JKD8389t-yH-5t8JMHSS7swhidjjagLmxBn1BLV9z18i_SS9k7eIoFtxtuqFRutdgo1t37QgqgRLEwyiQxn4V0g.nBQTxWLi2_SSuAEHq6z8KQTguhioT1UzvPG6cwROg6o&dib_tag=se&keywords=kero+keyboard&qid=1797427555&sprefix=kero+%2Caps%2C424&sr=8-11">
+                <img src="Images/3rd section grid3_1.webp">
+                <p id="name">Kero | Wired RGB Keyboard</p>
+                </a>
+
+                <a class="items" href="https://www.amazon.in/Kreo-Backlight-Mechanical-Customizable-White-Purple/dp/B0D816JKSZ/ref=sr_1_8?crid=1D4D5840IQ028&dib=eyJ2IjoiMSJ9.avDDJsNYmFLXLojKDX888GnS7dihZYZoF4ieMTpLcC8IA-17X5dHN63ARh8dX63BbY0-etYgK2uTkJMug7vQMKWFqfYQ0yrj_6v5LAxap66CMU2fBDmnC-uXHpKR86p4I1qETr7xSmJtCnVkxiU-JKD8389t-yH-5t8JMHSS7swhidjjagLmxBn1BLV9z18i_SS9k7eIoFtxtuqFRutdgo1t37QgqgRLEwyiQxn4V0g.nBQTxWLi2_SSuAEHq6z8KQTguhioT1UzvPG6cwROg6o&dib_tag=se&keywords=kero+keyboard&qid=1797427555&sprefix=kero+%2Caps%2C424&sr=8-8">
+                <img src="Images/3rd section grid3_2.webp">
+                <p id="name">Kero Hives | Wireless RGB Keyboard</p>
+                </a>
+
+                <a class="items" href="https://www.amazon.in/Kreo-Wireless-Mechanical-Pre-lubed-Absorption/dp/B0D83KJHQ6/ref=sr_1_12?crid=1D4D5840IQ028&dib=eyJ2IjoiMSJ9.avDDJsNYmFLXLojKDX888GnS7dihZYZoF4ieMTpLcC8IA-17X5dHN63ARh8dX63BbY0-etYgK2uTkJMug7vQMKWFqfYQ0yrj_6v5LAxap66CMU2fBDmnC-uXHpKR86p4I1qETr7xSmJtCnVkxiU-JKD8389t-yH-5t8JMHSS7swhidjjagLmxBn1BLV9z18i_SS9k7eIoFtxtuqFRutdgo1t37QgqgRLEwyiQxn4V0g.nBQTxWLi2_SSuAEHq6z8KQTguhioT1UzvPG6cwROg6o&dib_tag=se&keywords=kero+keyboard&qid=1797427555&sprefix=kero+%2Caps%2C424&sr=8-12">
+                <img src="Images/3rd section grid3_3.webp">
+                <p id="name">Kreo Swarm 75  | Wired Keyboard</p>
+                </a>
+
+                <a class="items" href="https://www.amazon.in/s?k=gaming+keyboard+mechanical&crid=1HTM11KLTMAC6&sprefix=Gaming+Keybopa%2Caps%2C1703&ref=nb_sb_ss_mvt-t11-ranker_1_14">
+                <img src="Images/3rd section grid3_4.webp">
+                <p id="name">Explore More Keyboards</p>
+                </a>
+
+            </div>
+
+         </div>  
+
+         <!-- 3rd Row of Card 4-->
+
+         <div class="card">
+              <h3>Everything Under ₹799 | Skincare & Makeup </h3>
+
+             <div class="cards_items card1">
+
+                <a class="items" href="https://www.amazon.in/Watermelon-Hyaluronic-Moisturized-Protection-Lightweight/dp/B0BQN2YWN5/ref=sr_1_8?crid=1FVZRQ2YI5UYN&dib=eyJ2IjoiMSJ9.TdrtBQVDKr5hPoQpJPxep38oaovdcvSMwzflDtrCNkqPaSuKRjRRRlAiBQxF5o_ByrsvSRvYhdc2HIM-ZxWD1vQxfnnpnpb8hud4JxaeDlMjhktmiOlAE1MawRxbd7p-b3myEDdkVOcCZf7cfVK5k1UWi7QY97RAfrpMb0Mkkh5b9bBlqZ3cMVliLFlsLJfsQIsSzfTdlMylW4CxL-z3I4_bnmNer4_ezcoiPJ6_WV0_s2iPu8v75SqorL70m0q2NxlGCko6qq99P2oZuucCFxWwuoD2sHACXhWerJn450A.tNfFxKMAy17VTd-AXL57eXcVBI1olD4EM2uExQxT8bg&dib_tag=se&keywords=dot+n+key+sunscreen&qid=1797427752&sprefix=dot+n+key+%2Caps%2C435&sr=8-8">
+                <img src="Images/3rd section grid4_1.webp">
+                <p id="name">Dot & Key Sunscreen | Cool Watermelon</p>
+                </a>
+
+                <a class="items" href="https://www.amazon.in/Strawberry-Ultra-light-Niacinamide-Non-Sticky-06-Cinnamon/dp/B0H8Y38GPX/ref=sr_1_24?crid=1FVZRQ2YI5UYN&dib=eyJ2IjoiMSJ9.TdrtBQVDKr5hPoQpJPxep38oaovdcvSMwzflDtrCNkqPaSuKRjRRRlAiBQxF5o_ByrsvSRvYhdc2HIM-ZxWD1vQxfnnpnpb8hud4JxaeDlMjhktmiOlAE1MawRxbd7p-b3myEDdkVOcCZf7cfVK5k1UWi7QY97RAfrpMb0Mkkh5b9bBlqZ3cMVliLFlsLJfsQIsSzfTdlMylW4CxL-z3I4_bnmNer4_ezcoiPJ6_WV0_s2iPu8v75SqorL70m0q2NxlGCko6qq99P2oZuucCFxWwuoD2sHACXhWerJn450A.tNfFxKMAy17VTd-AXL57eXcVBI1olD4EM2uExQxT8bg&dib_tag=se&keywords=dot+n+key+sunscreen&qid=1797427752&sprefix=dot+n+key+%2Caps%2C435&sr=8-24">
+                <img src="Images/3rd section grid4_2.webp">
+                <p id="name">Dot & Key Moisturizer | Heart Shaped</p>
+                </a>
+
+                <a class="items" href="https://www.amazon.in/Salicylic-Sensitive-Sulphate-Blemish-Clearing/dp/B0BCJZ289Q/ref=sr_1_9?crid=TLJC2IDW6I54&dib=eyJ2IjoiMSJ9.X3F9A2GyzxWUNu2dGu4qO-Y8Rw6WNpbG8y52JRuCyoNTf0AVqyxMQIZ8RZ8pYT6h4YnANyXUH4HQRkg3aTmO1zWuTWOIXoay4gNkDLaz6hY_aliPb9tLMe4IZ9rCw0A4Dd6ol5mSAWC8NF3Rd5wwEK7zYhjcwn1qOWp9qkSks8m3KWtPxfTZijjpzN79-64RWto7AqGDhatcgjMU--bKHtokNdrzZe97eGutxbvfBVoG-2ShPXle0RT3Mg62iJF5-UK29__KDnlbqNsYQ-EsPvIapyZQC15CL_N3hypfMos.PvgXVKZHfK4wfK_zQWzi0I-nTyeLcRqGAlZ4uohLSrI&dib_tag=se&keywords=dot+n+key+facewash&qid=1797427797&sprefix=dot+n+key+su%2Caps%2C2472&sr=8-9">
+                <img src="Images/3rd section grid4_3.webp">
+                <p id="name">Dot & Key Facewash | Cica </p>
+                </a>
+
+                <a class="items" href="https://www.amazon.in/Salicylic-Sensitive-Sulphate-Blemish-Clearing/dp/B0BCJZ289Q/ref=sr_1_9?crid=TLJC2IDW6I54&dib=eyJ2IjoiMSJ9.X3F9A2GyzxWUNu2dGu4qO-Y8Rw6WNpbG8y52JRuCyoNTf0AVqyxMQIZ8RZ8pYT6h4YnANyXUH4HQRkg3aTmO1zWuTWOIXoay4gNkDLaz6hY_aliPb9tLMe4IZ9rCw0A4Dd6ol5mSAWC8NF3Rd5wwEK7zYhjcwn1qOWp9qkSks8m3KWtPxfTZijjpzN79-64RWto7AqGDhatcgjMU--bKHtokNdrzZe97eGutxbvfBVoG-2ShPXle0RT3Mg62iJF5-UK29__KDnlbqNsYQ-EsPvIapyZQC15CL_N3hypfMos.PvgXVKZHfK4wfK_zQWzi0I-nTyeLcRqGAlZ4uohLSrI&dib_tag=se&keywords=dot+n+key+facewash&qid=1797427797&sprefix=dot+n+key+su%2Caps%2C2472&sr=8-9">
+                <img src="Images/3rd section grid4_4.webp">
+                <p id="name">Dot & Key Cooling Facewash</p>
+                </a>
+
+             </div>
+
+         </div>  
+
+     </div>
+
+     <!-- The end of hero section and cards -->
+     <!-- The footer layouts -->
+
+     <div class="footer_signin">
+        <h2>See personalized recommendations</h2>
+
+        <a>
+            <a id="button_sign" href="https://www.amazon.in/gp/css/homepage.html">Sign in</a>
+            <p>New Customer? <a href="https://www.amazon.in/gp/css/homepage.html">Start here</a></p>
+        </a>
+
+     </div>
+
+     <div class="Back_top">
+        <p><a href="#">Back to top</a></p>
+     </div>
+
+     <div class="Wrap_about">
+
+        <div>
+            <p>Get to Know Us</p>
+
+            <ul>
+                <li><a href="https://www.aboutamazon.in/?utm_source=gateway&utm_medium=footer">Amazon</a></li>
+                <li><a href="https://atoz.amazon/en-us/jobs/#origurl=https%3A%2F%2Famazon.jobs%2F&origref=https%3A%2F%2Fwww.amazon.in%2F">Careers</a></li>
+                <li><a href="https://press.aboutamazon.com/press-release-archive">Press Releases</a></li>
+                <li><a href="https://www.amazon.science/">Amazon Science</a></li>
+            </ul>
+        </div>
+
+        <div>
+            <p>Connect with Us</p>
+
+            <ul>
+                <li><a href="https://www.facebook.com/AmazonIN">Facebook</a></li>
+                <li><a href="https://x.com/AmazonIN">Twitter</a></li>
+                <li><a href="https://www.instagram.com/amazondotin">Instagram</a></li>
+            </ul>
+
+        </div>
+
+        <div>
+            <p>Make Money with Us</p>
+
+            <ul>
+                <li><a href="https://www.amazon.in/b/?node=2838698031&ld=AZINSOANavDesktopFooter_C&ref_=nav_footer_sell_C">on Amazon</a> </li>
+                <li><a href="https://www.amazon.in/b/?node=16192220031&ref_=map_1_b2b_GW_FT">under Amazon Accelerator</a> </li>
+                <li><a href="https://sell.amazon.in/brand-registry/?ref=AOINABRLGNRFOOT&ld=AOINABRLGNRFOOT">Protect and Build Your Brand</a></li>
+                <li><a href="https://sell.amazon.in/grow-your-business/amazon-global-selling?ld=AZIN_Footer_V1&ref=AZIN_Footer_V1">Amazon Global Selling</a></li>
+                <li><a href="https://supply.amazon.com/?ref_=footer_sta&lang=en-IN">Supply to Amazon</a></li>
+                <li><a href="https://affiliate-program.amazon.in/?utm_campaign=assocshowcase&utm_medium=footer&utm_source=GW&ref_=footer_assoc">Become an Affiliate</a></li>
+                <li><a href="https://sell.amazon.in/?ref_=asin_soa_rd&ld=AWRGINFBAfooter">Fulfilment by Amazon</a></li>
+                <li><a href="https://advertising.amazon.com/en-gb">Advertise Your Products</a></li>
+                <li><a href="https://www.amazon.in/amazonpay/home?ref_=footer_mm_apay">Amazon Pay on Merchants</a></li>
+            </ul>
+        </div>
+
+        <div>
+            <p>Let Us help You</p>
+
+            <ul>
+                <li><a href="https://www.amazon.in/gp/css/homepage.html?ref_=footer_ya">Account</a></li>
+                <li><a href="https://www.amazon.in/ap/signin?openid.pape.max_auth_age=3600&openid.return_to=https%3A%2F%2Fwww.amazon.in%2Fspr%2Freturns%2Fhomepage%2Fhomepage.html%3Fref_%3Dfooter_hy_f_4&openid.identity=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0%2Fidentifier_select&openid.assoc_handle=amzn_psr_desktop_in&openid.mode=checkid_setup&language=en_IN&openid.claimed_id=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0%2Fidentifier_select&openid.ns=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0">Returns Centre</a></li>
+                <li><a href="https://www.amazon.in/ap/signin?openid.pape.max_auth_age=3600&openid.return_to=https%3A%2F%2Famazon.in%2Fyour-product-safety-alerts%3Fref_%3Dfooter_bsx_ypsa&openid.identity=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0%2Fidentifier_select&openid.assoc_handle=amzn_yourrecalls_in&openid.mode=checkid_setup&language=en_IN&openid.claimed_id=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0%2Fidentifier_select&openid.ns=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0">Recalls and Product Safety Alerts</a></li>
+                <li><a href="https://www.amazon.in/gp/help/customer/display.html?nodeId=G202034930&ref_=footer_swc">100% Purchase Protection</a></li>
+                <li><a href="https://www.amazon.in/gp/browse.html?node=6967393031&ref_=footer_mobapp">Amazon App Download</a></li>
+                <li><a href="https://www.amazon.in/gp/help/customer/display.html?nodeId=G508510&ref_=footer_gw_m_b_he">Help</a></li>
+            </ul>
+        </div>
+
+     </div>
+
+     <div class="Logo_finall">
+        <img src="Images/amazon_logo.webp">
+
+        <select>
+            <option>English</option>
+        </select>
+
+        <select>
+            <option>India</option>
+        </select>
+     </div>
+
+
+     <div class="last_footer">
+
+        <div class="wrapp_grid">
+
+            <a href="https://www.abebooks.com/">
+            <p class="foot_name">AbeBooks</p>
+            <p class="foot_desc">Books, art & collectibles</p>
+            </a>
+
+            <a href="https://aws.amazon.com">
+            <p class="foot_name">Amazon Web Services</p>
+            <p class="foot_desc">Scalable Cloud Computing Services</p>
+            </a>
+
+            <a href="https://www.audible.in">
+            <p class="foot_name">Audible</p>
+            <p class="foot_desc">Download Audio Books</p>
+            </a>
+
+            <a href="https://www.imdb.com">
+            <p class="foot_name">IMDb</p>
+            <p class="foot_desc">Movies, TV & Celebrities</p>
+            </a>
+
+            <a href="https://www.shopbop.com">
+            <p class="foot_name">Shopbop</p>
+            <p class="foot_desc">Designer Fashion Brands</p>
+            </a>
+
+            <a href="https://business.amazon.in">
+            <p class="foot_name">Amazon Business</p>
+            <p class="foot_desc">Everything For Your Business</p>
+            </a>
+
+            <a href="https://music.amazon.in">
+            <p class="foot_name">Amazon Music</p>
+            <p class="foot_desc">Stream millions of songs</p>
+            </a>
+
+        </div>
+
+            <div class="foot_links">
+            <a href="#">Conditions of Use & Sale</a>
+            <a href="#">Privacy Notice</a>
+            <a href="#">Interest-Based Ads</a>
+            </div>
+
+            <p class="copyright">&copy; 1996-2026, Amazon.com, Inc. or its affiliates</p>
+
+    </div>
+
+</body>
+</html>
