@@ -2,6 +2,8 @@
 
 A frontend clone of the Amazon website, built with **HTML** and **CSS** as a web development practice project.
 
+**Live Demo:** https://shivanshuagrawal807-debug.github.io/Amazon-Clone/
+
 ## About
 
 This project recreates the look and layout of the Amazon homepage, including the header, navigation bar and the product grid sections. It is purely a frontend project, so there is no backend, login or real shopping functionality.
